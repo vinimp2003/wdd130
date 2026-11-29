@@ -22,6 +22,7 @@ jobs:
           cp -r Portal-Page site/portal
           cp -r flags site/flags
           cp -r ice site/ice
+          cp -r fonseca site/fonseca
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
