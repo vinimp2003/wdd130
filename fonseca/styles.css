@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background-color: #51D1ED;
+    color: #000000;
+}
+
+h1, h2, h3, a {
+    font-family: Calibri, sans-serif;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+img {
+    max-width: 100%;
+}
+
+p, li {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 30px;
+    background-color: #ED9A51;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+}
+
+nav a {
+    padding: 10px 15px;
+}
+
+nav a:hover {
+    background-color: #FFFFFF;
+    border-radius: 30px;
+    
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0 0 20px;
+}
+
+.hero {
+    position: relative;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    min-height: 100vh;
+    padding: 40px 30px;
+}
+
+.hero img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.hero h1 {
+    color: #FFFFFF;
+    text-shadow: 2px 2px 6px #000000;
+}
+
+.hero a {
+    align-self: center;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 1.25rem;
+}
+
+.learn {
+    background-color: #51EDB3;
+}
+
+.things {
+    background-color: #EDA708;
+}
+
+.hero a:hover {
+    background-color: #FFFFFF;
+}
+
+.about {
+    padding: 0 30px 30px;
+}
+
+.about h2 {
+    text-align: center;
+}
+
+.about img {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.things-page {
+    background-color: #51EDB3;
+}
+
+.history-page {
+    background-color: #F5DEB3;
+}
+
+.things-page header,
+.history-page header {
+    justify-content: center;
+}
+
+.things-page header {
+    background-color: #51EDB3;
+}
+
+.history-page header {
+    background-color: #51D1ED;
+}
+
+.things-page main,
+.history-page main {
+    padding: 30px;
+}
+
+.things-page main {
+    text-align: center;
+}
+
+.things-page ul {
+    padding: 0;
+    list-style: none;
+}
+
+.things-page main img {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.activities {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.wide {
+    grid-column: 1 / -1;
+}
+
+.foods {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.activities section,
+.foods article {
+    padding: 20px;
+    background-color: #FFFFFF;
+    
+}
+
+.history-page h1 {
+    font-family: "Times New Roman", serif;
+}
+
+.history-page main img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.events {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 40px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 8px;
+}
+
+th {
+    background-color: #51D1ED;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: #ED9A51;
+}
+
+@media screen and (max-width: 900px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .events,
+    .activities,
+    .foods {
+        display: block;
+    }
+
+    .activities section,
+    .foods article {
+        margin-bottom: 20px;
+    }
+}
